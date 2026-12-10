@@ -65,8 +65,8 @@ my-portfolio/
 │   ├── css-certificate.jpg
 │   └── js-certificate.jpg
 └── screenshots/
-    ├── desktop-view.png
-    └── mobile-view.png
+    ├── desktop-view.jpg
+    └── mobile-view.jpg
 ```
 
 ## How to Run Locally
