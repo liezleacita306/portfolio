@@ -1,100 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portfolio | Portfolio</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Liezle Acita, BS Information Technology student.">
+  <meta name="theme-color" content="#07142f">
+  <title>Personal Portfolio | Loading...</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-  <!-- 🔝 Navigation -->
-  <header class="site-header">
-    <nav class="nav">
-      <a href="#" class="brand">Portfolio </a>
-      <ul class="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About Me</a></li>
-        <li><a href="#certificates">Certificates</a></li>
-        <li><a href="#contact">Contact</a></li>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header>
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="logo"><span class="cube" aria-hidden="true">⬡</span><span id="site-name">My Portfolio</span></a>
+      <div class="nav-actions">
+        <button id="themeBtn" class="utility-btn" type="button" aria-label="Switch color theme" title="Switch color theme">☀</button>
+        <button id="menuBtn" class="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+      </div>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li><li><a href="#skills">Skills</a></li><li><a href="#certificates">Certificates</a></li><li><a href="#contact">Contact</a></li>
       </ul>
-      <button id="theme-toggle">☀️</button>
     </nav>
   </header>
 
- <section id="home" class="section hero">
-  <img src="537141759_1503497827489062_4101756024219435771_n.jpg" alt="Liezle Acita" class="profile-pic">
-  <h1>Hello, I'm <span class="highlight">Liezle Acita</span></h1>
-  <p>​𝔹𝕊𝕀𝕋 𝟜𝕥𝕙 𝕐𝕖𝕒𝕣 𝕊𝕋𝕌𝔻𝔼ℕ𝕋</p>
-</section>
+  <div id="loading" class="status-message" role="status" aria-live="polite">Loading portfolio information...</div>
+  <div id="error" class="status-message error-message" role="alert" hidden>Sorry, the portfolio information could not be loaded. Please check that data/portfolio.json exists and try again.</div>
 
-
-  <!-- 👤 About Me -->
-<section id="about" class="section">
-  <div class="section-header">
-    <h2>About Me</h2>
-    <div class="edit-controls">
-      <button id="edit-toggle">✏️ Edit</button>
-    </div>
-  </div>
-
-  <div id="about-content" class="about-content" contenteditable="false">
-    <p>Hello! I'm Liezle Acita, a passionate web developer who enjoys creating
-      interactive and user-friendly websites. I love learning new technologies
-      and improving my skills.</p>
-  </div>
-</section>
-
-
-  <!-- 📜 Certificates -->
-  <section id="certificates" class="section">
-    <h2>My Certificates</h2>
-    <div class="cert-grid">
-      <div class="cert-card">
-        <img src="552755686_1884005862458701_7400046851414351712_n.jpg" alt="Certificate 1">
-        <p>Introduction to HTML</p>
+  <main id="main-content" hidden>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="intro">Hi, I'm</p>
+          <h1 id="hero-name"></h1>
+          <p id="hero-tagline" class="description"></p>
+          <div class="hero-buttons"><a href="#projects" class="btn primary">View Projects →</a><a href="#contact" class="btn outline">Contact Me</a></div>
+          <div id="hero-tags" class="tech-tags" aria-label="Technology highlights"></div>
+        </div>
+        <aside class="hero-profile-card" aria-label="Profile photo">
+          <img id="hero-profile-image" src="images/profile.png" alt="Portrait of Liezle Acita">
+        </aside>
       </div>
-      <div class="cert-card">
-        <img src="553549551_24580253731602558_5951235824480233182_n.jpg" alt="Certificate 2">
-        <p>Introduction to CSS</p>
+    </section>
+
+    <section id="about" class="section"><div class="container">
+      <div class="section-heading"><p>GET TO KNOW ME</p><h2>About <span>Me</span></h2></div>
+      <div class="about-grid">
+        <div class="about-intro"><h3 id="about-heading"></h3></div>
+        <div class="about-text"><div id="about-paragraphs"></div>
+          <div class="about-details">
+            <div><h4>INTERESTS</h4><ul><li>Learning web development</li><li>Exploring new technologies</li><li>Creating useful applications</li><li>Improving programming skills</li></ul></div>
+            <div><h4>GOALS</h4><ul><li>Complete my IT degree</li><li>Become a professional web developer</li><li>Gain experience through IT projects</li></ul></div>
+          </div>
+        </div>
       </div>
-      <div class="cert-card">
-        <img src="553150458_31454534267494218_3980872504805622181_n.jpg" alt="Certificate 3">
-        <p>JavaScript Fundamentals</p>
-      </div>
-    </div>
-  </section>
+    </div></section>
 
- <!-- 📩 Contact -->
-<section id="contact" class="section">
-  <h2>Contact Me</h2>
+    <section id="education" class="section alternate"><div class="container">
+      <div class="section-heading"><p>MY BACKGROUND</p><h2>My <span>Education</span></h2></div><div id="education-list" class="card-grid"></div>
+    </div></section>
 
-  <p>📘 Facebook: 
-    <a href="https://www.facebook.com/liezle.garcia.acita" target="_blank">
-      Liezle Acita
-    </a>
-  </p>
+    <section id="projects" class="section"><div class="container">
+      <div class="section-heading"><p>WHAT I'VE CREATED</p><h2>My <span>Projects</span></h2></div>
+      <div class="project-tools"><label class="visually-hidden" for="projectSearch">Search projects</label><input id="projectSearch" type="search" placeholder="Search projects..." autocomplete="off"><div id="projectFilters" class="filter-buttons" aria-label="Filter projects"></div></div>
+      <div id="project-list" class="card-grid"></div><p id="no-projects" class="empty-state" hidden>No projects match your search.</p>
+    </div></section>
 
-  <p>📸 Instagram: 
-    <a href="https://www.instagram.com/acitaliezle16/" target="_blank">
-      @liezle_acita
-    </a>
-  </p>
+    <section id="skills" class="section alternate"><div class="container">
+      <div class="section-heading"><p>MY TECHNOLOGIES</p><h2>My <span>Skills</span></h2></div><div id="skills-list" class="skills-grid"></div>
+    </div></section>
 
-  <p>📧 Email: 
-    <a href="liezleacita306@gmail.com">liezleacita306@gmail.com</a>
-  </p>
+    <section id="certificates" class="section"><div class="container">
+      <div class="section-heading"><p>MY ACHIEVEMENTS</p><h2>My <span>Certificates</span></h2></div><div id="certificate-list" class="card-grid"></div>
+    </div></section>
 
-  <p>📱 Contact Number: 
-    <a href="tel:+639667011457">+639667011457</a>
-  </p>
-</section>
+    <section id="contact" class="section alternate"><div class="container">
+      <div class="section-heading"><p>LET'S CONNECT</p><h2>Contact <span>Me</span></h2></div>
+      <div class="contact-card"><h3>Let's Get in Touch!</h3><p id="contact-message"></p><p class="email"><a id="contact-email" href="#"></a></p><div id="social-links" class="social-links"></div></div>
+    </div></section>
+  </main>
 
-
-  <!-- 🔻 Footer -->
-  <footer class="site-footer">
-    &copy; 2025 Liezle Acita.
-  </footer>
-
-  <script src="script.js"></script>
+  <footer><p id="footer-text">Portfolio</p></footer>
+  <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 </body>
 </html>

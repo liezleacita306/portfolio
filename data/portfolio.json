@@ -1,0 +1,136 @@
+
+{
+  "personalInfo": {
+    "name": "Liezle Acita",
+    "role": "BSIT Student",
+    "email": "liezleacita306@gmail.com",
+    "profileImage": "images/profile.png",
+    "tagline": "IT STUDENT & ASPIRING WEB DEVELOPER · PHILIPPINES",
+    "about": [
+      "I am a Bachelor of Science in Information Technology student at Caraga State University, College of Computing and Information Sciences.",
+      "I enjoy learning web development and creating simple, useful, and responsive websites.",
+      "My goal is to improve my programming skills and become a professional web developer."
+    ],
+    "contactMessage": "Have a question or want to connect? Send me an email."
+  },
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "label": "GitHub",
+      "url": "https://github.com/liezleacita306"
+    },
+    {
+      "platform": "LinkedIn",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/liezle-acita-6070723b2"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend Development",
+      "items": ["HTML5", "CSS3", "JavaScript"]
+    },
+    {
+      "category": "Backend and Database",
+      "items": ["PHP", "MySQL", "JSON"]
+    },
+    {
+      "category": "Tools and Design",
+      "items": ["Visual Studio Code", "Figma", "Git and GitHub"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology (BSIT)",
+      "department": "College of Computing and Information Sciences",
+      "period": "2022 – Present",
+      "description": "Currently pursuing a degree in Information Technology, focusing on web development, programming, database management, and software development."
+    },
+    {
+      "institution": "Agusan National High School",
+      "program": "Senior High School",
+      "department": "",
+      "period": "2020 – 2022",
+      "description": "Completed Senior High School, developing foundational knowledge and skills for higher education."
+    },
+    {
+      "institution": "Agusan National High School",
+      "program": "Junior High School",
+      "department": "",
+      "period": "2016 – 2019",
+      "description": "Completed Junior High School education and developed essential academic and personal skills."
+    },
+    {
+      "institution": "Maon Elementary School",
+      "program": "Elementary Education",
+      "department": "",
+      "period": "2010 – 2016",
+      "description": "Completed elementary education and established a strong foundation in basic learning."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Thesis Scheduling System",
+      "description": "A web-based thesis scheduling system with expertise-based panel assignment. It matches thesis topics with panelist expertise and helps organize panel assignments.",
+      "image": "images/project1.svg",
+      "technologies": [
+        "Web Development",
+        "PostgreSQL",
+        "Supabase",
+        "Gemini Embeddings"
+      ],
+      "category": "Academic",
+      "link": "https://automation-panelist.vercel.app"
+    },
+    {
+      "title": "Student Information Management System",
+      "description": "A web-based Student Information Management System with an integrated AI chatbot that helps manage student information and provides data-driven answers to student-related queries.",
+      "image": "images/project2.svg",
+      "technologies": [
+        "Node.js",
+        "JavaScript",
+        "JSON",
+        "AI Chatbot"
+      ],
+      "category": "Academic",
+      "link": "https://student-mgmt-system.onrender.com/"
+    },
+    {
+      "title": "Team Profile Website",
+      "description": "A group project website called Innovate Together that introduces team members through their profiles, roles, and photos.",
+      "image": "images/project3.svg",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Web Design"
+      ],
+      "category": "Academic",
+      "link": "https://exis8.github.io/Team_Profile/"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Introduction to HTML",
+      "image": "images/html-certificate.jpg",
+      "issuer": "SoloLearn",
+      "date": "September 30, 2025"
+    },
+    {
+      "title": "Introduction to CSS",
+      "image": "images/css-certificate.jpg",
+      "issuer": "SoloLearn",
+      "date": "September 30, 2025"
+    },
+    {
+      "title": "Introduction to JavaScript",
+      "image": "images/js-certificate.jpg",
+      "issuer": "SoloLearn",
+      "date": "September 30, 2025"
+    }
+  ],
+  "footer": {
+    "copyright": "All Rights Reserved."
+  }
+}
